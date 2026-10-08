@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "claude/trusting-mccarthy-1eqh22",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "claude/trusting-mccarthy-1eqh22": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "claude/trusting-mccarthy-1eqh22",
+    "origin"
+  ]
+}
